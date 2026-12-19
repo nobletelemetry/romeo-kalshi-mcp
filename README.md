@@ -1,5 +1,12 @@
 <p align="center"><img src="assets/banner.svg" alt="Noble Telemetry | romeo-kalshi-mcp" width="100%" /></p>
 
+<p align="center">
+  <a href="https://github.com/justindrouthier-svg/romeo-kalshi-mcp/actions"><img src="https://github.com/justindrouthier-svg/romeo-kalshi-mcp/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/MCP-v2-10F5A8" alt="MCP v2" />
+  <img src="https://img.shields.io/badge/license-MIT-F5B731" alt="MIT License" />
+</p>
+
 **Own the metal, own the math.**
 
 `romeo-kalshi-mcp` is a zero-custody, read-only **Kalshi MCP v2 server**, **dual Ed25519 + RSA-PSS signer**, **exact Decimal parabolic fee calculator**, and **1-second L2 CLOB tick recorder** by [Noble Telemetry](https://romeodesk.com).
