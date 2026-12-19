@@ -28,7 +28,7 @@ romeo-kalshi-auth-check = "romeo_kalshi_mcp.auth:cli_check"
 [project.urls]
 Homepage = "https://romeodesk.com"
 Documentation = "https://romeodesk.com/scribe-wire"
-Repository = "https://github.com/justindrouthier-svg/romeo-kalshi-mcp"
+Repository = "https://github.com/nobletelemetry/romeo-kalshi-mcp"
 
 [tool.setuptools.packages.find]
 where = ["src"]

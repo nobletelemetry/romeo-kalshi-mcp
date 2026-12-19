@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Noble Telemetry | romeo-kalshi-mcp" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/justindrouthier-svg/romeo-kalshi-mcp/actions"><img src="https://github.com/justindrouthier-svg/romeo-kalshi-mcp/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/nobletelemetry/romeo-kalshi-mcp/actions"><img src="https://github.com/nobletelemetry/romeo-kalshi-mcp/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/MCP-v2-10F5A8" alt="MCP v2" />
   <img src="https://img.shields.io/badge/license-MIT-F5B731" alt="MIT License" />
@@ -15,7 +15,7 @@
 
 ### Claude Code
 ```bash
-claude mcp add romeo-kalshi -- uvx --from git+https://github.com/justindrouthier-svg/romeo-kalshi-mcp romeo-kalshi-mcp
+claude mcp add romeo-kalshi -- uvx --from git+https://github.com/nobletelemetry/romeo-kalshi-mcp romeo-kalshi-mcp
 ```
 
 ### Cursor (`~/.cursor/mcp.json`)
@@ -24,7 +24,7 @@ claude mcp add romeo-kalshi -- uvx --from git+https://github.com/justindrouthier
   "mcpServers": {
     "romeo-kalshi": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/justindrouthier-svg/romeo-kalshi-mcp", "romeo-kalshi-mcp"],
+      "args": ["--from", "git+https://github.com/nobletelemetry/romeo-kalshi-mcp", "romeo-kalshi-mcp"],
       "env": { "KALSHI_ENV": "prod", "KALSHI_API_KEY_ID": "", "KALSHI_PRIVATE_KEY_PATH": "" }
     }
   }
@@ -33,7 +33,7 @@ claude mcp add romeo-kalshi -- uvx --from git+https://github.com/justindrouthier
 
 ### Standalone 1-Second CLOB Recorder (Zero API Keys)
 ```bash
-uvx --from git+https://github.com/justindrouthier-svg/romeo-kalshi-mcp romeo-clob-record --tickers KXBTC15M-26DEC191200-00 --out ticks.csv
+uvx --from git+https://github.com/nobletelemetry/romeo-kalshi-mcp romeo-clob-record --tickers KXBTC15M-26DEC191200-00 --out ticks.csv
 ```
 
 ## Need Production Infrastructure?
