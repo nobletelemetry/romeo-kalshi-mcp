@@ -15,7 +15,7 @@
 
 ### Claude Code
 ```bash
-claude mcp add romeo-kalshi -- uvx romeo-kalshi-mcp
+claude mcp add romeo-kalshi -- uvx --from git+https://github.com/justindrouthier-svg/romeo-kalshi-mcp romeo-kalshi-mcp
 ```
 
 ### Cursor (`~/.cursor/mcp.json`)
@@ -24,7 +24,7 @@ claude mcp add romeo-kalshi -- uvx romeo-kalshi-mcp
   "mcpServers": {
     "romeo-kalshi": {
       "command": "uvx",
-      "args": ["romeo-kalshi-mcp"],
+      "args": ["--from", "git+https://github.com/justindrouthier-svg/romeo-kalshi-mcp", "romeo-kalshi-mcp"],
       "env": { "KALSHI_ENV": "prod", "KALSHI_API_KEY_ID": "", "KALSHI_PRIVATE_KEY_PATH": "" }
     }
   }
@@ -33,7 +33,7 @@ claude mcp add romeo-kalshi -- uvx romeo-kalshi-mcp
 
 ### Standalone 1-Second CLOB Recorder (Zero API Keys)
 ```bash
-romeo-clob-record --tickers KXBTC15M-26DEC191200-00 --out ticks.csv
+uvx --from git+https://github.com/justindrouthier-svg/romeo-kalshi-mcp romeo-clob-record --tickers KXBTC15M-26DEC191200-00 --out ticks.csv
 ```
 
 ## Need Production Infrastructure?
