@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romeo-kalshi-mcp"
+version = "1.0.0"
+description = "Zero-custody Kalshi MCP v2 server with dual Ed25519 + RSA-PSS signing, exact Decimal parabolic fee math, and a 1-second CLOB tick recorder."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Noble Telemetry", email = "support@romeodesk.com"}]
+requires-python = ">=3.10"
+keywords = ["kalshi", "mcp", "prediction-markets", "ed25519", "rsa-pss", "orderbook", "clob", "claude-code", "cursor"]
+dependencies = [
+    "cryptography>=42.0.0",
+    "httpx[http2]>=0.27.0",
+    "mcp>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "pytest-asyncio>=0.24.0"]
+
+[project.scripts]
+romeo-kalshi-mcp = "romeo_kalshi_mcp.server:main"
+romeo-clob-record = "romeo_kalshi_mcp.clob_recorder:main"
+romeo-kalshi-auth-check = "romeo_kalshi_mcp.auth:cli_check"
+
+[project.urls]
+Homepage = "https://romeodesk.com"
+Documentation = "https://romeodesk.com/scribe-wire"
+Repository = "https://github.com/justindrouthier-svg/romeo-kalshi-mcp"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
